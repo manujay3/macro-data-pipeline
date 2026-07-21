@@ -216,3 +216,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Environment Variables (CRITICAL)
+.env
+.env.local
+
+# Airflow specific
+airflow-webserver.pid
+airflow.cfg
+airflow.db
+logs/
